@@ -1,5 +1,5 @@
-OMO Training Examples Required for >95% Accuracy vs Vocabulary Size
-| Vocab Size (words)  | Training Examples Required for >95% Accuracy   |
+OMO Training Examples Required for >=95% Accuracy vs Vocabulary Size
+| Vocab Size (words)  | Training Examples Required for >=95% Accuracy   |
 |------|---------|
 | 84   | 3500    |
 | 160  | 6000    |
